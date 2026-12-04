@@ -33,7 +33,42 @@
     footer{background:var(--navy);color:#d5dce6;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white}
     .lang{border:1px solid #ffffff55;background:transparent;color:white;border-radius:20px;padding:7px 12px;cursor:pointer}
     @media(max-width:760px){.hero{padding:55px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.portrait{justify-self:start;max-width:330px}.portrait img{height:400px}nav{gap:11px;font-size:.82rem}.nav{align-items:flex-start;padding:16px 0;flex-direction:column}.roles{grid-template-columns:1fr}.item{grid-template-columns:1fr;gap:4px}section{padding:58px 0}}
-  </style>
+  
+/* REALNAGABON PHOTO GALLERY */
+.gallery-section {
+  padding: 60px 0;
+  background: #f7f4ed;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform .3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.04);
+}
+
+@media (max-width: 760px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .gallery-grid img {
+    height: 170px;
+  }
+}
+</style>
 </head>
 <body>
 <header><div class="wrap nav">
@@ -97,6 +132,29 @@
       <a class="btn secondary" style="background:#172943;color:white;border-color:#172943" href="https://www.youtube.com/@Realnagabon" target="_blank" rel="noopener noreferrer">YouTube</a>
     </div>
     <p class="note" style="margin-top:20px" data-en="WhatsApp contact is displayed publicly on this website. Use a dedicated business number if you do not want your personal number shared." data-ha="Ana nuna hanyar WhatsApp a fili a wannan website. Idan ba ka son bayyana lambar sirrinka, yi amfani da wata lambar kasuwanci ta musamman.">WhatsApp contact is displayed publicly on this website. Use a dedicated business number if you do not want your personal number shared.</p>
+  </div>
+</section>
+
+<!-- REALNAGABON PHOTO GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">REALNAGABON</div>
+      <h2>Photo Gallery</h2>
+      <p>Official Photos of Babangida Malam</p>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="RealNagabon_HD_01.jpg" alt="Realnagabon Photo 1">
+      <img src="RealNagabon_HD_02.jpg" alt="Realnagabon Photo 2">
+      <img src="RealNagabon_HD_03.jpg" alt="Realnagabon Photo 3">
+      <img src="RealNagabon_HD_05.jpg" alt="Realnagabon Photo 5">
+      <img src="RealNagabon_HD_06.jpg" alt="Realnagabon Photo 6">
+      <img src="RealNagabon_HD_07.jpg" alt="Realnagabon Photo 7">
+      <img src="RealNagabon_HD_08.jpg" alt="Realnagabon Photo 8">
+      <img src="RealNagabon_HD_09.jpg" alt="Realnagabon Photo 9">
+      <img src="RealNagabon_HD_10.jpg" alt="Realnagabon Photo 10">
+    </div>
   </div>
 </section>
 
